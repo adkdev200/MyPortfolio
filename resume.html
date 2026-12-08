@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Resume of Dev Adhikari, AI engineer building agent systems and compact language models.">
+  <title>Dev Adhikari: Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="resume.css">
+</head>
+<body>
+  <nav class="page-nav" aria-label="Resume actions">
+    <a href="index.html">← Portfolio</a>
+    <button type="button" onclick="window.print()">Print / Save as PDF</button>
+  </nav>
+
+  <main class="resume-sheet">
+    <header class="resume-header">
+      <div>
+        <p class="location">Kathmandu, Nepal</p>
+        <h1>Dev Adhikari</h1>
+        <p class="role">AI Engineer / Agent Systems / Applied Machine Learning</p>
+      </div>
+      <address>
+        <a href="mailto:adkdev200@gmail.com">adkdev200@gmail.com</a>
+        <a href="https://github.com/adkdev200">github.com/adkdev200</a>
+        <a href="https://www.linkedin.com/in/dev-adhikari-a9b737382/">LinkedIn profile</a>
+        <a href="https://www.adhikaridev.com.np">adhikaridev.com.np</a>
+      </address>
+    </header>
+
+    <section class="summary" aria-labelledby="summary-title">
+      <h2 id="summary-title">Profile</h2>
+      <p>AI engineer and full-stack developer building tool-using agents, computer-use infrastructure, and language models. Recent work includes Nexus, a 30.16M-parameter cybersecurity language model trained from scratch in PyTorch, alongside agent workflows for research, automation, and desktop control.</p>
+    </section>
+
+    <section aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Selected projects</h2>
+        <span>Projects, 2024 to present</span>
+      </div>
+
+      <article class="project">
+        <div class="project-title">
+          <h3>Nexus-30M</h3>
+          <a href="https://github.com/adkdev200/Nexus-30M">GitHub ↗</a>
+        </div>
+        <p class="project-stack">PyTorch / Transformers / Cybersecurity NLP</p>
+        <ul>
+          <li>Built a compact decoder language model from scratch, with a standard configuration of 30.16M parameters, an 8-layer architecture, and an 8,192-token vocabulary.</li>
+          <li>Created a data preparation and training workflow using MITRE ATT&amp;CK, CAPEC, CISA KEV, and optional custom documents; implemented pretraining, chat fine-tuning, and inference.</li>
+          <li>Published the trained checkpoint and tokenizer on Hugging Face: <a href="https://huggingface.co/adkdev200/Nexus-30M">adkdev200/Nexus-30M ↗</a>.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="project-title">
+          <h3>Universal Computer Control</h3>
+          <a href="https://github.com/adkdev200/Universal-Computer-Control">GitHub ↗</a>
+        </div>
+        <p class="project-stack">Python / MCP / Accessibility APIs / OCR and vision</p>
+        <ul>
+          <li>Developed a cross-platform MCP server for AI agents to operate Windows and Linux desktops through accessibility interfaces, OCR, vision, and physical-input fallbacks.</li>
+          <li>Designed an observe, act, verify, and recover interaction loop for more dependable computer-use workflows.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="project-title">
+          <h3>Vanguard</h3>
+          <a href="https://github.com/adkdev200/Vanguard">GitHub ↗</a>
+        </div>
+        <p class="project-stack">LangGraph / MCP / Playwright / Python</p>
+        <ul>
+          <li>Built a long-running research agent that produces cited HTML newsletters, delivers them to a mailing list, and schedules follow-ups for time-sensitive events.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="project-title">
+          <h3>Deep Research Workflow</h3>
+          <a href="https://github.com/adkdev200/research_workflow">GitHub ↗</a>
+        </div>
+        <p class="project-stack">LangGraph / Tavily / Pydantic / Ollama</p>
+        <ul>
+          <li>Created a multi-step research pipeline that gathers sources, plans report sections, runs research workers in parallel, and assembles citation-heavy reports.</li>
+        </ul>
+      </article>
+
+      <article class="project compact-project">
+        <div class="project-title">
+          <h3>Additional work</h3>
+          <span>Selected repositories</span>
+        </div>
+        <p><a href="https://github.com/adkdev200/Sarah">Sarah</a>, <a href="https://github.com/adkdev200/CCPA-Compliance-RAG-System">CCPA Compliance RAG</a>, <a href="https://github.com/adkdev200/English-to-Hindi--Transformer-from-scratch-">English to Hindi Transformer</a></p>
+      </article>
+    </section>
+
+    <section class="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Technical toolkit</h2>
+      <div class="skill-columns">
+        <p><strong>AI / ML</strong> PyTorch, Transformers, language modeling, RAG, model fine-tuning</p>
+        <p><strong>Agents</strong> LangGraph, MCP, tool use, computer-use automation, Playwright</p>
+        <p><strong>Engineering</strong> Python, FastAPI, Pydantic, ChromaDB, HTML, CSS, JavaScript</p>
+        <p><strong>Security data</strong> MITRE ATT&amp;CK, CAPEC, CISA KEV</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>Dev Adhikari</span>
+      <a href="index.html">Portfolio / adhikaridev.com.np</a>
+    </footer>
+  </main>
+</body>
+</html>
