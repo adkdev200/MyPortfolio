@@ -1,0 +1,39 @@
+<button id="openUber">Open route in Uber</button>
+
+<script>
+  const clientId = "St9LhmoU1B2EGf4T3bPgcXLe4KI4zwm_";
+
+  const pickup = {
+    latitude: 27.7172,
+    longitude: 85.3240,
+    name: "Pickup",
+    address: "Kathmandu"
+  };
+
+  const destination = {
+    latitude: 27.6966,
+    longitude: 85.3591,
+    name: "Destination",
+    address: "Tribhuvan International Airport, Kathmandu"
+  };
+
+  document.getElementById("openUber").addEventListener("click", () => {
+    const url = new URL("https://m.uber.com/looking");
+
+    url.searchParams.set("client_id", clientId);
+    url.searchParams.set("pickup", JSON.stringify({
+      latitude: pickup.latitude,
+      longitude: pickup.longitude,
+      addressLine1: pickup.name,
+      addressLine2: pickup.address
+    }));
+    url.searchParams.set("drop[0]", JSON.stringify({
+      latitude: destination.latitude,
+      longitude: destination.longitude,
+      addressLine1: destination.name,
+      addressLine2: destination.address
+    }));
+
+    window.location.href = url.toString();
+  });
+</script>
